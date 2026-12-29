@@ -1,16 +1,41 @@
-## Hi there 👋
+Hey there! 👋 I'm Anas Ansari
 
-<!--
-**4d-anas/4d-anas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Web Developer | Building Creative Web Experiences
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm learning web development and building projects to improve my skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Featured Project
+
+4D VERSE – Manga & Webtoon Reading Platform
+
+A free manga and webtoon reading platform built with modern web technologies.
+
+🌐 Live Website: https://4d-verse.vercel.app
+
+💻 Source Code: https://github.com/Not4Anas/4D-Verse
+
+Features:
+
+- User authentication
+- Manga stories, seasons and episodes
+- English and Hinglish reading options
+- 4D Shorts video feature
+- Admin dashboard
+
+Tech Stack:
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Supabase
+
+🛠️ Technologies I'm Working With
+
+Next.js • React • TypeScript • JavaScript • Tailwind CSS • Supabase • Git • GitHub
+
+🎯 My Goal
+
+To keep learning, building real-world projects, and growing as a web developer.
+
+Thanks for visiting my profile! 😊
